@@ -1,1 +1,1 @@
-Welcome to the Launcher wiki!
+# [How to add a server](https://github.com/CS2Browser/Launcher/wiki/How-to-add-a-server%3F)
