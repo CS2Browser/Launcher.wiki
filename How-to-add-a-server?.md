@@ -4,7 +4,7 @@ To **add the server**, you have to configure your fastdl first, for this, you ha
 
 Inside, you have to put the files that you want the player to download when entering, similar to the downloads.txt file of plugins like Zombie Reloaded.
 
-### Example:
+**Example**:
 characters/models/kaesar/gman/gman/gman/gman/gman_head_vmorf.vtex_c
 characters/models/kaesar/gman/gman/gman.vmdl_c
 characters/models/kaesar/gman/gman/gman_arms.vmdl_c
