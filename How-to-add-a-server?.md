@@ -3,7 +3,7 @@ To **add the server**, you have to configure your fastdl first, for this, you ha
 ### Example: 
 http://fastdl.mapeadores.com/cs2/51.255.30.119:27015.txt
 
-Inside, you have to put the files that you want the player to download when entering, similar to the downloads.txt file of plugins like Zombie Reloaded.
+Inside, you have to put the files that you want the player to download when entering (do not set the maps, the current map will be detected automatically), similar to the downloads.txt file of plugins like Zombie Reloaded.
 
 ### Example:
 characters/models/kaesar/gman/gman/gman/gman/gman_head_vmorf.vtex_c
